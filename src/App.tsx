@@ -6,9 +6,11 @@ const App = () => {
       <Route
         index
         element={
-          <a href="/new" target="new">
+          <button
+            onClick={() => window.open("/new", "new", "width=400,height=300")}
+          >
             New page
-          </a>
+          </button>
         }
       />
       <Route
